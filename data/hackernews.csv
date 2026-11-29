@@ -3889,3 +3889,33 @@ item_id,title,url,domain,author,points
 50654773,How WinHelp Files Work,https://quin.fyi/posts/how-winhelp-files-work.html,quin.fyi,frostbyte7,20
 50650253,Sydney Fire Ant Infestation,https://www.abc.net.au/news/2026-11-25/nsw-government-ramps-up-efforts-to-respond-to-fire-ants-/107424812,abc.net.au,altilunium,14
 50657300,fplotlib – Fortran Plotting Library,https://github.com/fortran-lang/fplotlib,github.com,AlexeyBrin,8
+50676723,Audible removes download option for purchased audiobooks,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks,consumerrights.wiki,DeepLogin,1202
+50676672,Farewell,https://github.com/p-e-w/heretic/issues/601,github.com,nolist_policy,1066
+50676390,Does Task Framing Change How Claude Code Works? A Preliminary Study,https://xinyadu.github.io/blog/claude-code-sabotage.html,xinyadu.github.io,abedelez,942
+50678901,Silently degrading the model's capabilities is sabotage,https://twitter.com/TimSweeneyEpic/status/2126682647862862063,twitter.com,tosh,714
+50681616,Show HN: I made a tiny live replica of SFO,https://tinysfo.com/,tinysfo.com,eiiot,352
+50681509,"Gmail ""Send as"" ends January 2027",https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing,emailfa.st,tombakerbuilds,327
+50676752,GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims,https://malspark.com/blog/malicious-gguf-models-hugging-face/,malspark.com,homarp,287
+50676199,Diablo II,https://www.filfre.net/2026/11/diablo-ii/,filfre.net,doppp,270
+50682659,PocketBase has moved off GitHub,https://github.com/pocketbase/pocketbase/issues/7872,github.com,p2detar,245
+50679708,Computer Disease (2020),https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/,blog.adafruit.com,jvanderbot,216
+50682381,The importance of understanding what the fuck is going on,https://blog.jsbarretto.com/post/understanding,blog.jsbarretto.com,notfried,196
+50680175,"M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive,earthquake.usgs.gov,dboreham,171
+50678273,Physics Breakthrough Simulator,https://pages.ethanmdavidson.com/ai-physics-breakthrough,pages.ethanmdavidson.com,machinerychorus,168
+50677861,Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run,https://github.com/RiccardoSottini/AffrescoUI,github.com,RiccardoSottini,116
+50637487,"Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive,sega-dreamcast-info.com,zdw,93
+50681474,Language Modeling Is Compression [pdf],https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf,proceedings.iclr.cc,gmays,83
+50682132,"Show HN: Archive95, an independent archive of the early web",https://archive95.net/,archive95.net,WumboSpasm,75
+50658063,What Changes When You Upgrade from PostgreSQL 18 to 19,https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18,rishigoomar.com,rgoomar,70
+50642567,Tilapia are multi-jawed monsters,https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/,signoregalilei.com,surprisetalk,64
+50681878,Werner Vogels' Tech predictions for 2027 and beyond,https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html,allthingsdistributed.com,simonebrunozzi,62
+50682897,"Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",https://github.com/Zabaca/peat,github.com,uptownhr,51
+50683565,Lua as a Query Language,https://remy.wang/blog/lua-ql.html,remy.wang,remywang,44
+50682432,"Show HN: Venndetta, daily Venn diagram puzzles about real-world data",https://trost.co/venndetta/,trost.co,matthewtoast,41
+50684400,Attention Kmart shoppers – music played over the store PA,https://www.attentionshoppers.net/,attentionshoppers.net,ChrisArchitect,40
+50659844,Conductive Dyes Could Turn Hair into EEG Electrodes,https://spectrum.ieee.org/hair-dye-eeg-electroencephalography,spectrum.ieee.org,dverlaeckt80,30
+50641990,Optimizing Rustc's next trait solver,https://donsz.nl/blog/optimizing-rustcs-next-trait-solver,donsz.nl,g0xA52A2A,22
+50683945,Cryptography Incident Review Group,https://cirg.org/,cirg.org,heavensteeth,17
+50654369,"A World of Maps, Folded Flat",https://www.chartography.net/p/a-world-of-maps-folded-flat,chartography.net,subaelyo,15
+50683972,Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan,https://adamgreenough.net/blog/wordpress-php-versions/,adamgreenough.net,xadz,12
+50651289,Doug Lea's Malloc,https://gee.cs.oswego.edu/dl/html/malloc.html,gee.cs.oswego.edu,grep_it,11
