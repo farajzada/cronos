@@ -3949,3 +3949,33 @@ item_id,title,url,domain,author,points
 50695539,Sudoku's Hidden Rule,https://cyrusjavan.com/posts/solving-with-uniqueness/,cyrusjavan.com,multifasciatus,24
 50693631,Porting Old Llamasoft Games to iOS,https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/,blog.gingerbeardman.com,ingve,21
 50673082,"Happy 60th Birthday to PDP-10, running ITS and Zork",https://hyperties.org/machine/games/zork/,hyperties.org,DonHopkins,13
+50698903,"Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",https://github.com/QuixiAI/nvdriver,github.com,rreyes1979,901
+50707834,Initial Assessment of Anthropic's Findings on Lattice Cryptography,https://cirg.org/statements/1/,cirg.org,nwcs,702
+50699609,"We Must Pace the Frontier, Part 2",https://darioamodei.com/post/we-must-pace-the-frontier-part-2,darioamodei.com,denysvitali,531
+50705136,CrowdGPT – A Collaboratively Trained AI,https://www.crowdgpt.net/,crowdgpt.net,Vxtzq,502
+50707866,Best Buy Putting 4K UHD Discs Back on Store Shelves,https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/,mediaplaynews.com,kartik147,488
+50702171,A Visual Guide to Agent Harnesses,https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses,newsletter.maartengrootendorst.com,mariuz,342
+50706614,Usb2shell: Root on Linux from a USB Plug-In,https://usb2shell.com/,usb2shell.com,matanyall,299
+50706635,Writing a paper is no longer a signal,https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/,lemire.me,zdw,281
+50707904,Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf],https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf,github.com,Skrillor,281
+50708657,Advent of Puzzles – An advent calendar with 25 logic puzzles,https://adventofpuzzles.io/,adventofpuzzles.io,ruslan5t,274
+50704063,People must remain in control of the future,https://openai.com/index/people-must-remain-in-control-of-the-future/,openai.com,j4mie,270
+50712416,Hetzner Inference API,https://www.hetzner.com/ai/inference-api/,hetzner.com,PaoloBarbolini,259
+50703563,DoorDash reduced LLM search costs by 98% without losing accuracy,https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/,careersatdoordash.com,ersinesen,232
+50704184,Netflix turns low-fidelity media into production-grade HDR with GlowNet,https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da,netflixtechblog.com,mfrw,205
+50709211,Red heads are linked to a mutation that makes them resistant to anesthesia (2024),https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia,health.clevelandclinic.org,illidan1000,205
+50707490,Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second,https://bel.belfortlabs.com/,bel.belfortlabs.com,solyin,203
+50710269,Cloudflare Clairic System One Extraction Models Are Now Open-Weight,https://blog.cloudflare.com/open-clairic/,blog.cloudflare.com,reddmachine,202
+50712373,Bob's Company,https://lucumr.pocoo.org/2026/11/28/bob/,lucumr.pocoo.org,BerislavLopac,200
+50709585,Post-quantum cryptography is still safe,https://blog.cloudflare.com/pq-is-still-safe/,blog.cloudflare.com,soheilpro,153
+50686422,Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing,https://github.com/Th0rgal/satmux,github.com,joshcsimmons,129
+50708988,Why is the keyboard and telephone numbers in a different order? (2020),https://retrocomputing.stackexchange.com/questions/15611,retrocomputing.stackexchange.com,Skyfall106,104
+50683523,The Camera Caps Kenyans Are Paid to Wear While Going About Daily Lives,https://www.tuko.co.ke/people/family/647605-nairobi-mysterious-camera-caps-kenyans-paid-wear-daily-lives/,tuko.co.ke,gnabgib,68
+50684523,Reading unreadable tapes: A universal reader for mini QIC cartridges,https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader,dmitrybrant.com,zdw,32
+50685007,Chez Scheme from a Clojurian Perspective,https://get-aksh.com/blog/chez-from-a-clojurian-perspective,get-aksh.com,pushpankar,27
+50713342,Goals don't work. Rely on your values,https://adam.ci/train/goals-do-not-work/,adam.ci,adamci,27
+50713581,Show HN: A GUI for polishing the text your coding agent writes,https://draftmux.raine.dev/,draftmux.raine.dev,rane,22
+50688056,The Exponential Rise of Agent Instruction Files,https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html,homes.cs.washington.edu,reshabh,19
+50680403,'Big fat lady' hawk who ate too many chickens to fly soars free once again,https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479,cbc.ca,randycupertino,17
+50713737,Baggins End,https://www.bagginsend.net/,bagginsend.net,tosh,11
+50713966,Squashfs: Fix a lot of AI issues and AI style issues,https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html,lkml.iu.edu,gpi,11

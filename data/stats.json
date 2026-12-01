@@ -17,7 +17,7 @@
               "value": "ibobev"
             },
             {
-              "count": 40,
+              "count": 42,
               "value": "zdw"
             },
             {
@@ -25,7 +25,7 @@
               "value": "gmays"
             },
             {
-              "count": 34,
+              "count": 35,
               "value": "tosh"
             },
             {
@@ -45,12 +45,12 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2443
+          "unique": 2460
         },
         "domain": {
           "top": [
             {
-              "count": 295,
+              "count": 298,
               "value": "github.com"
             },
             {
@@ -66,7 +66,7 @@
               "value": "youtube.com"
             },
             {
-              "count": 36,
+              "count": 37,
               "value": "openai.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "anthropic.com"
             }
           ],
-          "unique": 2511
+          "unique": 2527
         }
       },
-      "total_records": 3950
+      "total_records": 3980
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4050
+  "total_records": 4080
 }
