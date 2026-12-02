@@ -3979,3 +3979,33 @@ item_id,title,url,domain,author,points
 50680403,'Big fat lady' hawk who ate too many chickens to fly soars free once again,https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479,cbc.ca,randycupertino,17
 50713737,Baggins End,https://www.bagginsend.net/,bagginsend.net,tosh,11
 50713966,Squashfs: Fix a lot of AI issues and AI style issues,https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html,lkml.iu.edu,gpi,11
+50718402,"Amazon Ergo: A fast, cost-effective open-weights model",https://www.aboutamazon.com/amazon-ergo,aboutamazon.com,mtw14,1746
+50730738,NSA advises immediate transition to post-quantum cryptography,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/,nsa.gov,intunderflow,766
+50728302,Don't Trust People Who Talk Like This,https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this,honest-broker.com,baud147258,693
+50698717,Advent of Code 2026,https://adventofcode.com/,adventofcode.com,saisundar,688
+50726701,CellGemma – Model built to help accelerate discovery of new cancer therapies,https://deepmind.google/models/gemma/cellgemma/,deepmind.google,estebandalelr,511
+50724017,Code-driven AI illustrations are more useful than images from image models,https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/,simonwillison.net,gmays,426
+50720734,Bacteria linked to inflammatory bowel disease identified with help from gamers,https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers,today.ucsd.edu,gmays,367
+50724381,OpenMono: The open-source mono font,https://openmono.com/,openmono.com,hn-aarvin,339
+50727922,The Bitter Lesson Ate Your AI Factory,https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/,zmievsa.org,adtovkat,305
+50724771,TinyGo 0.45.0,https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0,github.com,iaaan,285
+50729675,"GameMaker adopts Godot's AI policy, hoping to establish consistency",https://gamemaker.io/en/blog/gamemaker-ai-contributions,gamemaker.io,ivorius,165
+50730923,AI 'prepping' for the medium term,https://anil.recoil.org/notes/ai-prepping,anil.recoil.org,nerdypepper,108
+50716606,Ask HN: Who is hiring? (December 2026),https://news.ycombinator.com/item?id=50716606,news.ycombinator.com,whoishiring,68
+50731700,Lawmakers describe 'willful blindness' by Nvidia's Huang about national security,https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings,npr.org,blinding-streak,65
+50732321,Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning,https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8,wsj.com,bookofjoe,57
+50730556,Nvidia Partners with SpaceX to Launch Datacenters into Space,https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880,nextplatform.com,jonbaer,55
+50733083,Laravel Go,https://github.com/laravel/go,github.com,adrianthedev,54
+50732761,Subminute CI,https://engineering.moab.com/posts/subminute-ci/,engineering.moab.com,tamentis,54
+50731215,Finding faster quantum algorithms with agents and formal verification,https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/,deepmind.google,rbanffy,50
+50732125,Gemini 4 Live and Gemini 4 Live Translate,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/,blog.google,meetpateltech,48
+50730725,"Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/,praveenperera.com,praveenperera,38
+50732864,The end of freelance web development,https://marcarea.com/weblog/2026/11/04/ai-and-me,marcarea.com,vishnugupta,34
+50733106,Kagi Us-East4 Outage,https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95,status.kagi.com,natebc,27
+50732593,Fortnite is now available on Linux through Proton,https://twitter.com/FortniteStatus/status/2128130519758234032,twitter.com,tosh,26
+50716605,Ask HN: Who wants to be hired? (December 2026),https://news.ycombinator.com/item?id=50716605,news.ycombinator.com,whoishiring,25
+50731233,SubQSavant: 4M Context Window LLM,https://subq.ai/,subq.ai,sunbum,14
+50728913,Friends don't let friends build search on object stores,https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds,unum.cloud,ashvardanian,8
+50733552,Amber Eye: a Slay the Spire engine approaching top-level play,https://8e9f.github.io/amber_eye/,8e9f.github.io,gcmeplz,5
+50730306,"Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",https://pryzmera.com/,pryzmera.com,RedMindZ,4
+50727977,Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor,https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244,jobs.dover.com,adawg4,0
