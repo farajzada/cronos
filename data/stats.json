@@ -5,7 +5,7 @@
         "author": {
           "top": [
             {
-              "count": 63,
+              "count": 64,
               "value": "surprisetalk"
             },
             {
@@ -45,12 +45,12 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2477
+          "unique": 2496
         },
         "domain": {
           "top": [
             {
-              "count": 300,
+              "count": 304,
               "value": "github.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "anthropic.com"
             }
           ],
-          "unique": 2545
+          "unique": 2560
         }
       },
-      "total_records": 4010
+      "total_records": 4040
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4110
+  "total_records": 4140
 }
