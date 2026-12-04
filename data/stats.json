@@ -33,7 +33,7 @@
               "value": "rbanffy"
             },
             {
-              "count": 26,
+              "count": 27,
               "value": "theanonymousone"
             },
             {
@@ -45,12 +45,12 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2496
+          "unique": 2505
         },
         "domain": {
           "top": [
             {
-              "count": 304,
+              "count": 307,
               "value": "github.com"
             },
             {
@@ -74,7 +74,7 @@
               "value": "twitter.com"
             },
             {
-              "count": 26,
+              "count": 27,
               "value": "blog.google"
             },
             {
@@ -90,10 +90,10 @@
               "value": "anthropic.com"
             }
           ],
-          "unique": 2560
+          "unique": 2568
         }
       },
-      "total_records": 4040
+      "total_records": 4055
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4140
+  "total_records": 4155
 }
