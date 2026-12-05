@@ -4054,3 +4054,30 @@ item_id,title,url,domain,author,points
 50758542,An OS with no threads: The Actor Model,https://www.timdbg.com/posts/dbgos-actor-model/,timdbg.com,ingve,54
 50741720,Show HN: Custom X64-86 Operating System Written from Scratch,https://github.com/adriantips/boltossource,github.com,adrianbyte,46
 50756452,Plain Text Accounting,https://plaintextaccounting.org/,plaintextaccounting.org,saikatsg,33
+50762585,Did AI rediscover a cryptographic attack NSA had known since 2015?,https://an.dywa.ng/ecc.html,an.dywa.ng,cbeuw,823
+50762368,CleanYourTV: Remove Ads and Bloat from Android TV and Google TV,https://cleanyour.tv,cleanyour.tv,kls0e,457
+50764235,Into which trinitarian heresy hath ye fallen?,https://blesswrong.com,blesswrong.com,rachelshu,417
+50768834,My OpenAI Dot made a discovery without me asking,https://echo.ls/dots-cwc/,echo.ls,maplet,350
+50767100,I just heard from a reliable source that ECC P-256 was broken,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html,schneier.com,arto,345
+50764475,Claude still falls for old jailbreak exploits,https://spectrum.ieee.org/anthropic-ipo-security,spectrum.ieee.org,speckx,333
+50759568,Got PQC?,https://www.gotpqc.com,gotpqc.com,owenthejumper,321
+50762625,"Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",https://github.com/weavon/weavon,github.com,deyvium,247
+50764364,"Rare books destroyed in truck crash, upending Oakland man's future",https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/,oaklandside.org,gnabgib,227
+50764602,Our next chapter: Thunderbird Technologies Corporation,https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/,blog.thunderbird.net,abraham,197
+50761885,Wax: A User-Friendly Syntax for WebAssembly,https://tarides.com/blog/2026-11-26-wax/,tarides.com,theanonymousone,191
+50767789,"How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys,sethmlarson.dev,lumpa,182
+50763084,The spectrum between coding and vibe coding,https://dmitryfrank.com/articles/ai_for_coding_in_2026,dmitryfrank.com,dimonomid,172
+50767641,Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls,https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645,wsj.com,recsv-heredoc,159
+50765700,Measuring model capabilities for pacing the frontier,https://www.anthropic.com/research/measuring-capabilities-pacing-frontier,anthropic.com,georgehill,159
+50764457,Open Source Volumetric Capture,https://ritmps.github.io/chumps/,ritmps.github.io,bongoherbert,142
+50764816,"Darling: Steam, WebKit and the Road to Mac OS 9",https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/,blog.darlinghq.org,LubosD,130
+50767519,OpenAI's matrix multiplication paper solved a harder problem in computer science,https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/,newscientist.com,shinryuu,124
+50769342,OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf],https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf,github.com,xhevahir,123
+50765708,C64 3D first person game written in assembly by an LLM,https://github.com/needlestack/lest-c64,github.com,cyril-crutches,112
+50765213,Rust (game) is being rewritten in C#,https://rust.facepunch.com/news/skin-deep#RustEngine,rust.facepunch.com,flykespice,98
+50769304,Tinybrowser: A browser running directly in the browser,https://tinybrowser.ericc.ch/,tinybrowser.ericc.ch,auraham,61
+50766453,Minimax M4 Benchmarks on Artificial Analysis,https://artificialanalysis.ai/models/minimax-m4,artificialanalysis.ai,waximabbax,55
+50739109,Boris and Tibo: Silicon Valley Embraces the Franchise Player,https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html,dbreunig.com,dbreunig,20
+50769052,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,https://andonlabs.com/evals/mmm-bench,andonlabs.com,lukaspetersson,16
+50748207,The Demise of Deno,https://kitsonkelly.com/posts/demise-of-deno,kitsonkelly.com,todsacerdoti,13
+50770069,"UBS: 3,302 billionaires now hold almost $20T wealth",https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html,ubs.com,hliyan,9

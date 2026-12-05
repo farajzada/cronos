@@ -9,7 +9,7 @@
               "value": "surprisetalk"
             },
             {
-              "count": 60,
+              "count": 61,
               "value": "speckx"
             },
             {
@@ -33,7 +33,7 @@
               "value": "rbanffy"
             },
             {
-              "count": 27,
+              "count": 28,
               "value": "theanonymousone"
             },
             {
@@ -45,12 +45,12 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2505
+          "unique": 2523
         },
         "domain": {
           "top": [
             {
-              "count": 307,
+              "count": 310,
               "value": "github.com"
             },
             {
@@ -79,21 +79,21 @@
             },
             {
               "count": 24,
+              "value": "anthropic.com"
+            },
+            {
+              "count": 24,
               "value": "arstechnica.com"
             },
             {
               "count": 23,
               "value": "nytimes.com"
-            },
-            {
-              "count": 23,
-              "value": "anthropic.com"
             }
           ],
-          "unique": 2568
+          "unique": 2582
         }
       },
-      "total_records": 4055
+      "total_records": 4082
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4155
+  "total_records": 4182
 }
