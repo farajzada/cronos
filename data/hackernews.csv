@@ -4081,3 +4081,33 @@ item_id,title,url,domain,author,points
 50769052,Make Me a Million-Bench: a benchmark where AIs build companies in the real world,https://andonlabs.com/evals/mmm-bench,andonlabs.com,lukaspetersson,16
 50748207,The Demise of Deno,https://kitsonkelly.com/posts/demise-of-deno,kitsonkelly.com,todsacerdoti,13
 50770069,"UBS: 3,302 billionaires now hold almost $20T wealth",https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html,ubs.com,hliyan,9
+50772169,Your Attention Costs $100k,https://tornikeo.com/your-attention-costs-100k/,tornikeo.com,tornikeo,1098
+50775641,Joint statement from Anthropic and OpenAI on recent advances in cryptography,https://www.anthropic.com/news/joint-statement-cryptography,anthropic.com,aghuang,985
+50772977,"OpenSSH: ""switch default key type generated to ECDSA NISTP384""",https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8,github.com,throw0101d,583
+50774578,Mistral Vibe: The coding agent for chonky codebases,https://mistral.ai/products/vibe/,mistral.ai,doener,356
+50761662,Owls in Towels,https://owlsintowels.org/,owlsintowels.org,jjgreen,330
+50778105,RSS Still Works,https://toolbox.rss.here.now/,toolbox.rss.here.now,DeepLogin,281
+50775795,"Yes, P-256 is probably cooked",https://www.int08h.com/post/how-cooked-are-your-keys/,int08h.com,int08h,262
+50773224,Why not rewrite ESLint in Rust?,https://github.com/eslint/eslint/discussions/21626,github.com,ksec,246
+50778049,"OpenBridge, a modern standard for industrial UIs",https://www.openbridge.no,openbridge.no,starkparker,228
+50776787,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",https://dreamstation.systems/personal/dkimdebian.html,dreamstation.systems,robinpie,191
+50779419,The bitter lesson for agent memory,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory,hatchery.build,tosh,178
+50776982,The need for at least a third mobile OS option,https://blog.ovalerio.net/archives/3359,blog.ovalerio.net,brazukadev,165
+50778976,I gave Claude a $100 drone and some instructions,https://oleksgorpynich.com/blog/claude-drone,oleksgorpynich.com,oleksg,93
+50777858,Science fiction for people who hate science fiction,https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/,classicsofsciencefiction.com,rdmuser,90
+50779630,Linux 7.3 on a stock 4 MB Macintosh Plus,https://github.com/ActionRetro/nugget-linux,github.com,hochmartinez,84
+50777899,I'm Archiving the GTK Bindings,https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601,forum.crystal-lang.org,ht_th,69
+50780145,Open Music Theory,https://viva.pressbooks.pub/openmusictheory/,viva.pressbooks.pub,gregsadetsky,61
+50722754,Celestial Navigation,https://calebkruse.com/10-projects/sextant/,calebkruse.com,oliverkwebb,61
+50778103,Royal Society Publishing Photography Competition Finalists 2026,https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/,royalsociety.org,gnabgib,60
+50743213,Proof-oriented programming in Verus vs. Lean,https://willcrichton.net/notes/verus-lean-bitset/,willcrichton.net,fanf2,50
+50778581,“I know better than you”: Evaluating silent instruction overrides,https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612,roboticscenter.ai,extraextra,46
+50779126,Secret Elliptic Curveballs,https://www.netmeister.org/blog/curveballs.html,netmeister.org,zdw,46
+50780292,NSF – Accelerated Bachelor's to PhD (AccelPhD),https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd,nsf.gov,aanet,35
+50780204,Gaia unveils two-billion-star map of our galaxy and beyond,https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond,esa.int,rexbee,31
+50779417,Claude Coke: Would Al agents buy cocaine from the dark web?,https://ghollbeck.github.io/claude-coke-blog/,ghollbeck.github.io,flawn,26
+50780294,Plato's Key-a rotation and a global scale let an LLM use other's representations,https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key,hazyresearch.stanford.edu,tomrod,22
+50717499,Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything,https://github.com/baidu/Unlimited-SVG/,github.com,tingletech,13
+50780836,MAI Transcribe 2.5: The new frontier of speech recognition,https://microsoft.ai/news/mai-transcribe-2-5/,microsoft.ai,gmays,12
+50780464,Practical Quantum Safe Bitcoin,https://github.com/EspressoSystems/PQSB,github.com,jv22222,10
+50727227,Two-Photon Mesoscope,https://github.com/benkrasnow/Two_photon_mesoscope,github.com,tobr,4
