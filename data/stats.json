@@ -5,7 +5,7 @@
         "author": {
           "top": [
             {
-              "count": 65,
+              "count": 66,
               "value": "surprisetalk"
             },
             {
@@ -17,12 +17,12 @@
               "value": "ibobev"
             },
             {
-              "count": 43,
-              "value": "zdw"
+              "count": 44,
+              "value": "gmays"
             },
             {
               "count": 43,
-              "value": "gmays"
+              "value": "zdw"
             },
             {
               "count": 37,
@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2549
+          "unique": 2567
         },
         "domain": {
           "top": [
             {
-              "count": 318,
+              "count": 319,
               "value": "github.com"
             },
             {
-              "count": 58,
+              "count": 61,
               "value": "news.ycombinator.com"
             },
             {
@@ -63,11 +63,11 @@
             },
             {
               "count": 38,
-              "value": "youtube.com"
+              "value": "twitter.com"
             },
             {
-              "count": 37,
-              "value": "twitter.com"
+              "count": 38,
+              "value": "youtube.com"
             },
             {
               "count": 37,
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2617
+          "unique": 2633
         }
       },
-      "total_records": 4141
+      "total_records": 4171
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4241
+  "total_records": 4271
 }
