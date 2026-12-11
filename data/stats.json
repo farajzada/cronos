@@ -9,7 +9,7 @@
               "value": "surprisetalk"
             },
             {
-              "count": 62,
+              "count": 63,
               "value": "speckx"
             },
             {
@@ -45,12 +45,12 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2596
+          "unique": 2612
         },
         "domain": {
           "top": [
             {
-              "count": 324,
+              "count": 325,
               "value": "github.com"
             },
             {
@@ -62,11 +62,11 @@
               "value": "arxiv.org"
             },
             {
-              "count": 41,
+              "count": 43,
               "value": "twitter.com"
             },
             {
-              "count": 38,
+              "count": 39,
               "value": "youtube.com"
             },
             {
@@ -74,15 +74,15 @@
               "value": "openai.com"
             },
             {
-              "count": 28,
+              "count": 29,
               "value": "blog.google"
             },
             {
-              "count": 25,
+              "count": 26,
               "value": "anthropic.com"
             },
             {
-              "count": 24,
+              "count": 25,
               "value": "arstechnica.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "blog.cloudflare.com"
             }
           ],
-          "unique": 2664
+          "unique": 2682
         }
       },
-      "total_records": 4231
+      "total_records": 4261
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4331
+  "total_records": 4361
 }
