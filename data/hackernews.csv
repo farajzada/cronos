@@ -4288,3 +4288,32 @@ item_id,title,url,domain,author,points
 50786618,"The Ardent Titan, part 1",https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1/,blogs.mathworks.com,rbanffy,13
 50838312,The Swamp of Brilliant Ideas,https://ssg.dev/the-swamp-of-brilliant-ideas/,ssg.dev,surprisetalk,12
 50864702,Majority of proposed data centres in Texas do not have customers,https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914,ft.com,thm,9
+50867875,The abc conjecture [pdf],https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf,github.com,asdfologist,560
+50870018,I found re-used images in Alzheimer's papers,https://science.caseyhandmer.com/alzheimers/,science.caseyhandmer.com,momentmaker,537
+50865757,Ask HN: What are your favorite niche books?,https://news.ycombinator.com/item?id=50865757,news.ycombinator.com,Rocka24,404
+50870672,The extended Riemann hypothesis,https://math.mit.edu/~drew/erh/,math.mit.edu,pelican0,375
+50867581,"MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",https://www.openwall.com/lists/oss-security/2026/12/12/5,openwall.com,throwaway887228,344
+50867196,TableTop-Beamer: Atmospheric projection mapping for tabletop board games,https://github.com/McFredward/TableTop-Beamer,github.com,coconutrandom,344
+50869171,Cat Petting Simulator,https://pet-the-cat.pages.dev/,pet-the-cat.pages.dev,cainxinth,312
+50867211,Critical security update in Home Assistant 2026.12.2,https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/,home-assistant.io,coryalthoff,232
+50861722,Acorn Computers co-founder Chris Curry dies aged 80,https://www.bbc.co.uk/news/articles/cw62p1pevy79o,bbc.co.uk,ninjascotsman,225
+50871407,Installing PWA just became way easier,https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/,blogs.windows.com,sandromaglione,197
+50873078,"Memory safe C and C++, checked at compile time",https://safe-c-project.github.io/,safe-c-project.github.io,rurban,153
+50869674,Zinc: An OCaml Bytecode CPU on FPGA,https://www.tunbury.org/2026/12/02/zinc-fpga/,tunbury.org,UncleOxidant,127
+50872798,Ask HN: What are you optimistic about?,https://news.ycombinator.com/item?id=50872798,news.ycombinator.com,joddystreet,112
+50869295,Debian Linux on 2020 iPad Pro with A12Z SoC,https://github.com/Pauli1Go/a12z-linux,github.com,walterbell,111
+50872883,Extracting Smart Home Device Firmware with Electromagnetic Fault Injection,https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md,github.com,flotwig,98
+50796581,Building a 3″ 1S Toothpick FPV Drone,https://www.jakobmaier.at/posts/3-inch-toothpick-drone/,jakobmaier.at,tosh,97
+50870327,BMDS – Bare Metal Do Stuff,https://github.com/jthwho/bmds,github.com,AlexeyBrin,97
+50871717,S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors,https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/,quantumcomputingreport.com,gmays,87
+50870982,Why JRR Tolkien never goes out of date,https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date,economist.com,andsoitis,52
+50825662,Teaching distributed SQLite to agree on what time it is,https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/,philipotoole.com,otoolep,49
+50872481,SSH-only operating system for the Macintosh SE,https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/,tinkerdifferent.com,JojoFatsani,44
+50873021,OriDomi – fold the DOM like paper,https://oridomi.dmotz.net/,oridomi.dmotz.net,memalign,44
+50872936,RScode: A VSCode Clone in Rust,https://github.com/rokartur/rscode,github.com,AbuAssar,42
+50873458,Oxford Handbooks,https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk,global.oup.com,vismit2000,34
+50872758,"An Agreement with André, and What's Next",https://rubycentral.org/news/an-agreement-and-whats-next/,rubycentral.org,mooreds,33
+50872944,Inside Nokia's 60 KB General MIDI Soundbank,https://www.mattmontag.com/music/nokia-chippy-soundbank,mattmontag.com,montag,26
+50874344,Ace Music V1 Flash: Local open weight text to song,https://github.com/ACE-Music/ACE-Music-V1-Flash,github.com,rawsyn,12
+50874099,Tracing PostgreSQL Production Builds with eBPF and Dwarf,https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html,jnidzwetzki.github.io,f00dball,11
+50805616,The CertiRocq Verified Compiler,https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/,zoep.github.io,dverlaeckt80,6

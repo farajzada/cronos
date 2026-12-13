@@ -17,7 +17,7 @@
               "value": "ibobev"
             },
             {
-              "count": 45,
+              "count": 46,
               "value": "gmays"
             },
             {
@@ -25,7 +25,7 @@
               "value": "zdw"
             },
             {
-              "count": 38,
+              "count": 39,
               "value": "tosh"
             },
             {
@@ -41,20 +41,20 @@
               "value": "bookofjoe"
             },
             {
-              "count": 22,
+              "count": 23,
               "value": "andsoitis"
             }
           ],
-          "unique": 2625
+          "unique": 2640
         },
         "domain": {
           "top": [
             {
-              "count": 327,
+              "count": 334,
               "value": "github.com"
             },
             {
-              "count": 64,
+              "count": 66,
               "value": "news.ycombinator.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "blog.cloudflare.com"
             }
           ],
-          "unique": 2696
+          "unique": 2710
         }
       },
-      "total_records": 4289
+      "total_records": 4318
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4389
+  "total_records": 4418
 }
