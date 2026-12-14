@@ -5,7 +5,7 @@
         "author": {
           "top": [
             {
-              "count": 67,
+              "count": 68,
               "value": "surprisetalk"
             },
             {
@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2640
+          "unique": 2654
         },
         "domain": {
           "top": [
             {
-              "count": 334,
+              "count": 338,
               "value": "github.com"
             },
             {
-              "count": 66,
+              "count": 68,
               "value": "news.ycombinator.com"
             },
             {
@@ -74,7 +74,7 @@
               "value": "openai.com"
             },
             {
-              "count": 29,
+              "count": 30,
               "value": "blog.google"
             },
             {
@@ -82,7 +82,7 @@
               "value": "anthropic.com"
             },
             {
-              "count": 25,
+              "count": 26,
               "value": "arstechnica.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "blog.cloudflare.com"
             }
           ],
-          "unique": 2710
+          "unique": 2722
         }
       },
-      "total_records": 4318
+      "total_records": 4348
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4418
+  "total_records": 4448
 }
