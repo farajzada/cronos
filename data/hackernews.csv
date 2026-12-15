@@ -4347,3 +4347,33 @@ item_id,title,url,domain,author,points
 50852820,Soddy's Hexlet,https://www.futilitycloset.com/2026/11/23/soddys-hexlet/,futilitycloset.com,surprisetalk,7
 50848756,New Written Message from Helen Keller Found in Montana,https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library,ktvq.com,DANmode,3
 50881178,Bild AI (YC W25) Is a Founding Product Engineer,https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036,jobs.ashbyhq.com,rooppal,0
+50895017,Skydive,https://openai.com/index/meet-skydive/,openai.com,amima,1612
+50899404,GPT-6.3 Astra is a beast at video creation and 3D modeling,https://simonwillison.net/2026/Dec/13/astra-is-a-beast/,simonwillison.net,bigwheels,829
+50889233,HashiCorp HCP Terraform is still down after the weekend,https://status.hashicorp.com,status.hashicorp.com,Atreiden,703
+50893169,Gemini Agent,https://gemini.google/overview/agent/,gemini.google,asdfologist,606
+50894248,No home,https://ethanmarcotte.com/wrote/no-home/,ethanmarcotte.com,mikhael,520
+50895419,Technical Review at Oxide,https://rfd.shared.oxide.computer/rfd/0801,rfd.shared.oxide.computer,steveklabnik,477
+50896804,MacBooks can feel what you type: read keystrokes from the built-in motion sensor,https://github.com/ds-kimi/keytremor,github.com,daRealDodo,437
+50906571,Researcher releases iOS zero-day after no response from Apple,https://github.com/lostfnm/hotd0g,github.com,edent,415
+50903585,Principles of Loop Engineering,https://jonathannen.com/principles-of-loop-engineering/,jonathannen.com,goatley,369
+50897197,Unauthorized access to the information system of France's Ministry of Finance,https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/,presse.economie.gouv.fr,LelouBil,292
+50854178,How to get P-384 certificates from Let's Encrypt,https://sslboard.com/blog/p384-certificates-lets-encrypt.md/,sslboard.com,weddpros,240
+50906074,Ask HN: How do I stop getting dumber,https://news.ycombinator.com/item?id=50906074,news.ycombinator.com,akapadia4,121
+50870037,"Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4,apnews.com,1659447091,114
+50865952,Mecari – Japanese pronunciation and pitch accent predictor,https://google.github.io/mecari/,google.github.io,glebm,113
+50887502,Polish Diacritics: How To?,https://www.twardoch.com/download/polishhowto/index.html,twardoch.com,pndy,96
+50903429,The Xserve Raid Battery Module Has an iBook G3 Battery Inside,https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/,jeffgeerling.com,exploraz,77
+50906896,Amazon is stealing your voice,https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/,ericdidierbolton.com,edbltn,75
+50905922,Perplexity: The Browser in the Agent API,https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api,perplexity.ai,gmays,53
+50906352,Spanish court has ordered Proton to comply with LaLiga's request and block sites,https://twitter.com/ProtonVPN/status/2132843995231666445,twitter.com,akyuu,48
+50905672,This Weight Does Not Spark Joy,https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/,ianbarber.blog,hasheddan,46
+50866753,"""Christmascene"": A Christmas tree illuminated by quantum physics",https://www.admin.ch/en/newnsb/zxLuwCDmpUy5,admin.ch,andsoitis,43
+50872035,"Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html,nytimes.com,bookofjoe,39
+50906148,ZRuby: A Ruby Implementation in Zig,https://github.com/tenderlove/zruby,github.com,ksec,18
+50905670,A Programmable Firewall for Linux,https://pfw.sh/,pfw.sh,ok_major_9889,14
+50905666,Go Contributions in the LLM Era,https://go.dev/blog/llm-era,go.dev,technics256,13
+50906326,HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering,https://arxiv.org/abs/2612.19018,arxiv.org,donk8r,10
+50867706,Show HN: QR Torture Lab – 112 simulated QR code stress tests,https://threedollarqrcode.com/qr-print-lab/,threedollarqrcode.com,Ingineer008,9
+50906936,"ChatGPT: Chat, Work and Codex now share usage limits",https://help.openai.com/en/articles/6825453-chatgpt-release-notes,help.openai.com,polyrand,8
+50906767,The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB,https://jo3-l.dev/posts/chonky-sdk/,jo3-l.dev,jo3_l,5
+50906969,Sprites 2,https://docs.fly.io/sprites/sprites-2/overview,docs.fly.io,tosh,4

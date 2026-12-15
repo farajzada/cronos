@@ -17,7 +17,7 @@
               "value": "ibobev"
             },
             {
-              "count": 46,
+              "count": 47,
               "value": "gmays"
             },
             {
@@ -25,7 +25,7 @@
               "value": "zdw"
             },
             {
-              "count": 39,
+              "count": 40,
               "value": "tosh"
             },
             {
@@ -37,32 +37,32 @@
               "value": "theanonymousone"
             },
             {
-              "count": 26,
+              "count": 27,
               "value": "bookofjoe"
             },
             {
-              "count": 23,
+              "count": 24,
               "value": "andsoitis"
             }
           ],
-          "unique": 2654
+          "unique": 2670
         },
         "domain": {
           "top": [
             {
-              "count": 338,
+              "count": 341,
               "value": "github.com"
             },
             {
-              "count": 68,
+              "count": 69,
               "value": "news.ycombinator.com"
             },
             {
-              "count": 57,
+              "count": 58,
               "value": "arxiv.org"
             },
             {
-              "count": 43,
+              "count": 44,
               "value": "twitter.com"
             },
             {
@@ -70,7 +70,7 @@
               "value": "youtube.com"
             },
             {
-              "count": 38,
+              "count": 39,
               "value": "openai.com"
             },
             {
@@ -87,13 +87,13 @@
             },
             {
               "count": 24,
-              "value": "blog.cloudflare.com"
+              "value": "nytimes.com"
             }
           ],
-          "unique": 2722
+          "unique": 2738
         }
       },
-      "total_records": 4348
+      "total_records": 4378
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4448
+  "total_records": 4478
 }
