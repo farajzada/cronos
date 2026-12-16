@@ -21,11 +21,11 @@
               "value": "gmays"
             },
             {
-              "count": 44,
+              "count": 45,
               "value": "zdw"
             },
             {
-              "count": 40,
+              "count": 41,
               "value": "tosh"
             },
             {
@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2670
+          "unique": 2684
         },
         "domain": {
           "top": [
             {
-              "count": 341,
+              "count": 343,
               "value": "github.com"
             },
             {
-              "count": 69,
+              "count": 71,
               "value": "news.ycombinator.com"
             },
             {
@@ -62,11 +62,11 @@
               "value": "arxiv.org"
             },
             {
-              "count": 44,
+              "count": 45,
               "value": "twitter.com"
             },
             {
-              "count": 39,
+              "count": 40,
               "value": "youtube.com"
             },
             {
@@ -74,7 +74,7 @@
               "value": "openai.com"
             },
             {
-              "count": 30,
+              "count": 32,
               "value": "blog.google"
             },
             {
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2738
+          "unique": 2752
         }
       },
-      "total_records": 4378
+      "total_records": 4404
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4478
+  "total_records": 4504
 }
