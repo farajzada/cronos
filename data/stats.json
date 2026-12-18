@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2703
+          "unique": 2720
         },
         "domain": {
           "top": [
             {
-              "count": 344,
+              "count": 346,
               "value": "github.com"
             },
             {
-              "count": 73,
+              "count": 74,
               "value": "news.ycombinator.com"
             },
             {
@@ -78,7 +78,7 @@
               "value": "blog.google"
             },
             {
-              "count": 26,
+              "count": 27,
               "value": "anthropic.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2768
+          "unique": 2782
         }
       },
-      "total_records": 4434
+      "total_records": 4462
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4534
+  "total_records": 4562
 }
