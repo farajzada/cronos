@@ -4491,3 +4491,33 @@ item_id,title,url,domain,author,points
 50915620,Ultrasonic Investigations in Shopping Centres (2024),https://www.windytan.com/2024/06/ultrasonic-investigations-in-shopping.html,windytan.com,_Microft,22
 50958793,LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels,https://arxiv.org/abs/2612.14168,arxiv.org,matt_d,20
 50921806,DAWG – Generating transformer layers from scratch (interactive paper),https://galatheus-labs.github.io/dawg/paper/tutorial.html,galatheus-labs.github.io,eismcc,14
+50965083,Anthropic is becoming one of the greatest threats to scientific freedom,https://twitter.com/mark_k/status/2134189805395120497,twitter.com,fauigerzigerk,2075
+50966598,MIT + NO CLAUDE License (MITNC-1.0),https://github.com/the-shop/mitnc,github.com,grej,1710
+50968353,Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code,https://news.ycombinator.com/item?id=50968353,news.ycombinator.com,f6v,1133
+50971112,Don't pay Claude API rates,https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html,lukasschwab.me,lukasschwab,456
+50968901,Tell HN: LinkedIn is resorting to fraud to sell premium,https://news.ycombinator.com/item?id=50968901,news.ycombinator.com,neya,454
+50965782,1Password to stop using Linux devices after fake job interview led to breach,https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662,theregister.com,taubek,282
+50965110,What code looks like when you're blind,https://quin.fyi/posts/what-code-looks-like.html,quin.fyi,mwcampbell,226
+50961166,Woman experienced 'hibernation-like' state in winter for more than 30 years,https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter,theguardian.com,thunderbong,206
+50955613,City Wikis could make the internet kinda fun again,https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again,weirdgloop.org,cookmeplox,180
+50918178,ADHD Simulator,https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html,straitstimes.com,chakintosh,168
+50951469,Notes from atop the A.I. summit,https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm,idlewords.com,jashkenas,156
+50967977,Brilliant computer chip Diné weaving,http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html,righto.com,todsacerdoti,139
+50945868,FLAME: Modified LAME MP3 encoder,https://github.com/marcoarment/flame,github.com,josephduffy,130
+50952429,Lisperati 1000 DIY handheld computer (2021),https://github.com/drcode/lisperati-1000-diy,github.com,clircle,113
+50908720,The law of leaky abstractions (2002),https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/,joelonsoftware.com,jxmorris12,86
+50958165,Digital Watercolors Postcards,https://postcards.olup.me/windward-point,postcards.olup.me,olup,77
+50969462,"Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html,en.ara.cat,embedding-shape,72
+50966500,Linux in the Land of LLMs [video],https://www.youtube.com/watch?v=YGoV73qx12c,youtube.com,Betelbuddy,69
+50967788,Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks,https://www.manifold.security/blog/chicane-open-source-web-decoy,manifold.security,taubek,68
+50972351,OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ,https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026,github.com,rowanb,65
+50967415,Precision Clock XL,https://mitxela.com/projects/precision_clock_xl,mitxela.com,Brajeshwar,62
+50972208,The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q,https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture,alphaxiv.org,aghuang,60
+50908800,The Core Math Behind Transformers Was Invented in Soviet Georgia,https://valeman.medium.com/the-core-math-behind-transformers-was-not-invented-at-google-it-was-published-53-years-earlier-in-a07b44f37e01,valeman.medium.com,ibobev,54
+50969998,Signal Desktop Retains Contact Info After You Delete a Chat,https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/,resident.ngo,dantyti,47
+50970919,SSHush – a policy-aware SSH agent,https://sshu.sh/,sshu.sh,bpierre,38
+50972693,Claudnt: A chatbot that refuses every request,https://www.daniellitt.com/research-preview/,daniellitt.com,brian-bfz,30
+50923027,Fast Software Rendered 3D Graphics in an Interpreted Language,https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/,pointersgonewild.com,matheusmoreira,23
+50958100,Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs,https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133,discovermagazine.com,bookofjoe,16
+50932803,I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp,https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/,orazioscicolone.it,skiwithuge,13
+50971585,Finding a zero-day RCE in Zoom's custom video codec,https://mrbruh.com/zoom/#exploitation,mrbruh.com,Bluestein,11
