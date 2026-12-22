@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2762
+          "unique": 2781
         },
         "domain": {
           "top": [
             {
-              "count": 358,
+              "count": 361,
               "value": "github.com"
             },
             {
-              "count": 79,
+              "count": 80,
               "value": "news.ycombinator.com"
             },
             {
@@ -62,7 +62,7 @@
               "value": "arxiv.org"
             },
             {
-              "count": 47,
+              "count": 48,
               "value": "twitter.com"
             },
             {
@@ -70,7 +70,7 @@
               "value": "youtube.com"
             },
             {
-              "count": 40,
+              "count": 42,
               "value": "openai.com"
             },
             {
@@ -78,7 +78,7 @@
               "value": "blog.google"
             },
             {
-              "count": 28,
+              "count": 29,
               "value": "anthropic.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2825
+          "unique": 2837
         }
       },
-      "total_records": 4552
+      "total_records": 4582
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4652
+  "total_records": 4682
 }
