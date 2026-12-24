@@ -13,11 +13,11 @@
               "value": "speckx"
             },
             {
-              "count": 53,
+              "count": 54,
               "value": "ibobev"
             },
             {
-              "count": 47,
+              "count": 49,
               "value": "gmays"
             },
             {
@@ -29,7 +29,7 @@
               "value": "tosh"
             },
             {
-              "count": 32,
+              "count": 33,
               "value": "rbanffy"
             },
             {
@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2796
+          "unique": 2809
         },
         "domain": {
           "top": [
             {
-              "count": 365,
+              "count": 367,
               "value": "github.com"
             },
             {
-              "count": 84,
+              "count": 86,
               "value": "news.ycombinator.com"
             },
             {
@@ -66,12 +66,12 @@
               "value": "twitter.com"
             },
             {
-              "count": 43,
-              "value": "youtube.com"
+              "count": 44,
+              "value": "openai.com"
             },
             {
               "count": 43,
-              "value": "openai.com"
+              "value": "youtube.com"
             },
             {
               "count": 36,
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2850
+          "unique": 2863
         }
       },
-      "total_records": 4612
+      "total_records": 4642
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4712
+  "total_records": 4742
 }

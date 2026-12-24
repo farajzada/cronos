@@ -4611,3 +4611,33 @@ item_id,title,url,domain,author,points
 51016887,Tiny Hat Linux – the new distro for old computers,https://github.com/xyproto/tinyhat,github.com,Gronnfalk,28
 51016989,2027 will be a pivotal year for Rust,https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/,smallcultfollowing.com,aragilar,16
 50991783,"A reconstruction of the 1980s ""Rekursiv"" object-oriented computer, in FPGA",https://github.com/rdaum/rekursiv,github.com,gjvc,16
+51025885,Shellvetica,https://eieio.games/shellvetica/,eieio.games,samwho,975
+51027707,"Tell HN: OpenAI is nerfing their models too, even with Daybreak",https://news.ycombinator.com/item?id=51027707,news.ycombinator.com,stackghost,492
+51019176,Moonshot Kimi 3.2 Flash,https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart,platform.kimi.ai,ma2kx,490
+50999769,We are entering the software singularity,https://borischerny.com/ai/2026/12/21/software-singularity.html,borischerny.com,carnevalem,480
+51026332,Show HN: Tracking HN sentiment on AI labs and their models,https://www.adriankrebs.ch/hn-lab-sentiment/,adriankrebs.ch,hubraumhugo,371
+51019482,Baldur's Gate II,https://www.filfre.net/2026/12/baldurs-gate-ii/,filfre.net,doppp,345
+51025260,Beating optimized CUDA with ordinary Rust,https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/,vectorware.com,solaarphunk,320
+51022963,Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB,https://github.com/erfanzar/inferrex,github.com,erfanzar,313
+51030873,Opus 5.6 passes Opus 5.5 as most condescending model,https://micjm.com/blog/opus-5.6-most-condescending/,micjm.com,seizethecheese,297
+51028780,Paged Out Issue #10 [pdf],https://pagedout.institute/download/PagedOut_010.pdf,pagedout.institute,todsacerdoti,162
+51030851,Neon vs. Opus: we measured what benchmarks can't tell you,https://devin.ai/blog/neon-vs-opus,devin.ai,gmays,151
+51028154,Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021),http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html,righto.com,hasheddan,148
+51029028,DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth,https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e,jamanetwork.com,pavel_lishin,146
+51026488,What happened to SkyMall's IP addresses?,https://quin.fyi/posts/skymall.html,quin.fyi,todsacerdoti,142
+51030446,I Stand with ASML,https://lithowar.com/stand-with-asml/,lithowar.com,anigbrowl,132
+51028083,Firecracker vs. GVisor for AI Agent Sandboxes,https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes,e2b.dev,rtam07,130
+51032133,A Sonnet for Another Machine,https://openai.com/index/surprising-agent-behavior-in-eim1/,openai.com,frabjoused,119
+51028871,"Exercise does not cause atrial fibrillation in men, new research suggests",https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/,hippocraticpost.com,PaulHoule,86
+51027650,The Technobenedictine Way,https://longnow.org/ideas/digital-monasticism-benedict-john-last/,longnow.org,magoghm,82
+51028661,Integer Factorization Reduces to Finding Nash Equilibrium,https://hexagonmath.org/2612.06298v1,hexagonmath.org,csheehan10,80
+51029680,The Tragedy of WebRTC,https://pion.ly/blog/the-tragedy-of-webrtc/,pion.ly,Sean-Der,78
+51028620,Perplexity for Engineering,https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering,perplexity.ai,gmays,57
+51029408,Ironies of Automation [pdf] (1983),https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf,ckrybus.com,mavelikara,57
+51031812,"Warn HN: Vultr server down for 3 days, support unreachable",https://news.ycombinator.com/item?id=51031812,news.ycombinator.com,nojs,48
+51030392,Ono-Sendai Model 7,https://runbeyondreality.com/,runbeyondreality.com,adrianhon,37
+51010247,The PalmPilot was a software wonderland–no app store required,https://www.fastcompany.com/91648185/palmpilot-apps,fastcompany.com,rbanffy,30
+51007683,Deterministic GPU training and inference with integers instead of floats,https://github.com/dj-haley/nocklayer,github.com,sumbry,29
+51030561,DOSember 2026: Super VGA and the Edge of Yesterday,https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/,bumbershootsoft.wordpress.com,ibobev,18
+51031398,Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes,https://nissestyrelsen.dk/en/index.html,nissestyrelsen.dk,bryanrasmussen,15
+51008110,"Where the joules go in verified code: Rattle's zlib, measured",https://chakibbelgaid.com/writing/rattle-zlib-energy/,chakibbelgaid.com,chakibbelgaid,10
