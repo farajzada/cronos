@@ -17,7 +17,7 @@
               "value": "ibobev"
             },
             {
-              "count": 49,
+              "count": 50,
               "value": "gmays"
             },
             {
@@ -25,36 +25,36 @@
               "value": "zdw"
             },
             {
-              "count": 42,
+              "count": 45,
               "value": "tosh"
             },
             {
-              "count": 33,
+              "count": 34,
               "value": "rbanffy"
+            },
+            {
+              "count": 30,
+              "value": "theanonymousone"
             },
             {
               "count": 29,
               "value": "bookofjoe"
             },
             {
-              "count": 29,
-              "value": "theanonymousone"
-            },
-            {
               "count": 24,
               "value": "andsoitis"
             }
           ],
-          "unique": 2823
+          "unique": 2839
         },
         "domain": {
           "top": [
             {
-              "count": 368,
+              "count": 374,
               "value": "github.com"
             },
             {
-              "count": 88,
+              "count": 90,
               "value": "news.ycombinator.com"
             },
             {
@@ -62,16 +62,16 @@
               "value": "arxiv.org"
             },
             {
-              "count": 48,
+              "count": 49,
               "value": "twitter.com"
             },
             {
               "count": 44,
-              "value": "openai.com"
+              "value": "youtube.com"
             },
             {
-              "count": 43,
-              "value": "youtube.com"
+              "count": 44,
+              "value": "openai.com"
             },
             {
               "count": 36,
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2878
+          "unique": 2891
         }
       },
-      "total_records": 4671
+      "total_records": 4701
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4771
+  "total_records": 4801
 }
