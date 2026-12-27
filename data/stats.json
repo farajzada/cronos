@@ -5,7 +5,7 @@
         "author": {
           "top": [
             {
-              "count": 72,
+              "count": 73,
               "value": "surprisetalk"
             },
             {
@@ -33,7 +33,7 @@
               "value": "rbanffy"
             },
             {
-              "count": 30,
+              "count": 31,
               "value": "theanonymousone"
             },
             {
@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2839
+          "unique": 2849
         },
         "domain": {
           "top": [
             {
-              "count": 374,
+              "count": 376,
               "value": "github.com"
             },
             {
-              "count": 90,
+              "count": 91,
               "value": "news.ycombinator.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2891
+          "unique": 2909
         }
       },
-      "total_records": 4701
+      "total_records": 4731
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4801
+  "total_records": 4831
 }

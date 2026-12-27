@@ -4700,3 +4700,33 @@ item_id,title,url,domain,author,points
 51055548,Hardening Neural Networks for Space,https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/,bair.berkeley.edu,gmays,19
 51055742,Thin NbP wires outperform copper in computer chips,https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/,asminternational.org,rbanffy,13
 51056331,In-browser STM32 bare metal Arduino-like IDE,https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/,eevblog.com,drozd,4
+51061881,Tell HN: Everyone is building something and no one is using anything,https://news.ycombinator.com/item?id=51061881,news.ycombinator.com,thelamer,1383
+51062875,Frontier AI arrives in laptop-sized open models approximately 11 months later,https://epoch.ai/data-insights/laptop-open-models-eci-gap,epoch.ai,ksec,822
+51060641,"Simpler, Faster, Alternative to Nix",https://namios.dev/#,namios.dev,kunnbb,333
+51061657,The bitter lesson of biology: Compute doesn’t always win,https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology,aaronfeller.substack.com,JohnHammersley,298
+51055663,Pill designed to remove radioactive metals well tolerated in first human trial,https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial,michiganmedicine.org,geox,268
+51053815,Roughly Here: Finds where you are from network delay alone,https://roughlyhere.com/,roughlyhere.com,theanonymousone,237
+51059526,Show HN: Touch screens for Home Assistant – esphome / lvgl,https://github.com/MaxGramser/homeassistant_espscreen,github.com,tuct,231
+51058031,Abandonment of safe medical advice by LLMs under patient resistance,https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F,science.org,surprisetalk,194
+51057952,Pebble mosaic found at the school where Aristotle taught Alexander the Great,https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/,archaeologymag.com,geox,183
+51063954,Proxmox VE flaw lets container console users run commands as root on the host,https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root,stepsecurity.io,acossta,153
+51052680,Project Skymetal: Incrementally Porting Bazel from Java to Rust,https://github.com/bazelbuild/bazel/issues/32824,github.com,ejboy,149
+51059804,London's facial recognition cameras blur the lines between security and privacy,https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr,cnn.com,cisc,140
+51066416,UK Pirate Radio – Archive of British pirate radio stations,https://ukpirateradio.co.uk/,ukpirateradio.co.uk,rdmuser,137
+51032454,We Built the Saturn V,https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/,smithsonianmag.com,johnnyballgame,131
+51066798,Is buffer overflow detection already clean in Qwen3-32B?,https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b,lesswrong.com,dguard,127
+51066178,C/C++: Faster Than Light Compiler,https://rysana.com/ftlc,rysana.com,magoghm,126
+51052870,CosyAI: Cooperative Self-Hosting,https://cosyai.org/cooperative-self-hosting/,cosyai.org,layer8,124
+51058779,Moonotype: A font that runs Lua,https://moonotype.jross.dev/,moonotype.jross.dev,namjh,87
+51063338,My blog does not have DNSSEC any more,https://www.ralfj.de/blog/2026/12/22/dnssec.html,ralfj.de,ndr,82
+51068653,Toyota says its all-solid-state EV batteries are coming in 2027 or 2028,https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/,electrek.co,XCSme,50
+51024835,Midnight in Hanoi,https://vincecoppola.substack.com/p/midnight-in-hanoi,vincecoppola.substack.com,NaOH,43
+51025944,Why milk comes in bags in parts of Canada (2020),https://www.cbc.ca/radio/costofliving/we-answer-your-burning-questions-about-things-like-milk-bags-tariffs-condo-insurance-and-printer-cartridges-1.5409407/here-s-why-milk-comes-in-bags-in-parts-of-canada-1.5409420,cbc.ca,mooreds,38
+51067022,Reflections on Gandhi (1949),https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/,orwellfoundation.com,georgex7,38
+51068052,The Art of the Holzhausen,https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html,slate.com,flannery,36
+51047491,Rethinking the Linux desktop as a terminal multiplexer,https://ratspace.io/,ratspace.io,orhunp,34
+51069310,"Is by humans, for humans and about humans – statement of purpose",https://sic.pm/about/purpose/,sic.pm,todsacerdoti,16
+51062572,How BART Works,https://gaissmai.github.io/bart/,gaissmai.github.io,todsacerdoti,11
+51065904,Filling arbitrary shapes with non-overlapping procedural floral patterns,https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/,media.mit.edu,ndr,9
+51060847,Publishing Git repos with a static site generator,https://alexwlchan.net/2026/static-git/,alexwlchan.net,Tomte,7
+51032086,Chia Amisola: There Are No Gardens on the Internet,https://artlab.hyundai.com/commissions/chia-amisola-there-are-no-gardens-on-the-internet,artlab.hyundai.com,momentmaker,7
