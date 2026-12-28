@@ -41,16 +41,16 @@
               "value": "bookofjoe"
             },
             {
-              "count": 24,
+              "count": 25,
               "value": "andsoitis"
             }
           ],
-          "unique": 2849
+          "unique": 2864
         },
         "domain": {
           "top": [
             {
-              "count": 376,
+              "count": 377,
               "value": "github.com"
             },
             {
@@ -58,15 +58,15 @@
               "value": "news.ycombinator.com"
             },
             {
-              "count": 61,
+              "count": 62,
               "value": "arxiv.org"
             },
             {
-              "count": 49,
+              "count": 50,
               "value": "twitter.com"
             },
             {
-              "count": 44,
+              "count": 45,
               "value": "youtube.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "nytimes.com"
             }
           ],
-          "unique": 2909
+          "unique": 2923
         }
       },
-      "total_records": 4731
+      "total_records": 4760
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4831
+  "total_records": 4860
 }
