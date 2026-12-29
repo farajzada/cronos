@@ -13,7 +13,7 @@
               "value": "speckx"
             },
             {
-              "count": 54,
+              "count": 55,
               "value": "ibobev"
             },
             {
@@ -37,7 +37,7 @@
               "value": "theanonymousone"
             },
             {
-              "count": 29,
+              "count": 30,
               "value": "bookofjoe"
             },
             {
@@ -45,12 +45,12 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2864
+          "unique": 2877
         },
         "domain": {
           "top": [
             {
-              "count": 377,
+              "count": 382,
               "value": "github.com"
             },
             {
@@ -62,7 +62,7 @@
               "value": "arxiv.org"
             },
             {
-              "count": 50,
+              "count": 51,
               "value": "twitter.com"
             },
             {
@@ -83,17 +83,17 @@
             },
             {
               "count": 27,
-              "value": "arstechnica.com"
+              "value": "nytimes.com"
             },
             {
-              "count": 26,
-              "value": "nytimes.com"
+              "count": 27,
+              "value": "arstechnica.com"
             }
           ],
-          "unique": 2923
+          "unique": 2937
         }
       },
-      "total_records": 4760
+      "total_records": 4790
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4860
+  "total_records": 4890
 }
