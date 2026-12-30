@@ -33,7 +33,7 @@
               "value": "rbanffy"
             },
             {
-              "count": 31,
+              "count": 32,
               "value": "theanonymousone"
             },
             {
@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2877
+          "unique": 2892
         },
         "domain": {
           "top": [
             {
-              "count": 382,
+              "count": 386,
               "value": "github.com"
             },
             {
-              "count": 91,
+              "count": 92,
               "value": "news.ycombinator.com"
             },
             {
@@ -74,7 +74,7 @@
               "value": "openai.com"
             },
             {
-              "count": 36,
+              "count": 37,
               "value": "blog.google"
             },
             {
@@ -82,18 +82,18 @@
               "value": "anthropic.com"
             },
             {
-              "count": 27,
-              "value": "nytimes.com"
+              "count": 28,
+              "value": "arstechnica.com"
             },
             {
               "count": 27,
-              "value": "arstechnica.com"
+              "value": "nytimes.com"
             }
           ],
-          "unique": 2937
+          "unique": 2952
         }
       },
-      "total_records": 4790
+      "total_records": 4820
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4890
+  "total_records": 4920
 }

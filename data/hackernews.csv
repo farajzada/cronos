@@ -4789,3 +4789,33 @@ item_id,title,url,domain,author,points
 51098063,DeFormer: Latent-Based Music Source Separation Beyond Four Stems,https://facebookresearch.github.io/DeFormer/,facebookresearch.github.io,ChrisArchitect,13
 51067945,Swipterm: Boot unmodified ARM64 Linux kernels on iOS,https://github.com/swipt-automation/Swipterm,github.com,polyrand,9
 51071582,NetBSD: The operating system that refuses to retire,https://yespress.io/netbsd,yespress.io,jaypatelani,8
+51104011,Unauthorized exfiltration from a testing environment,https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/,blog.google,acossta,1570
+51109070,A 26-year-old glibc bug that gives you root without a password,https://wakefield.co/research/glibc-local-privilege-escalation,wakefield.co,MrFinch,839
+51106419,"Europe's Electricity, Live",https://380kv.eu/,380kv.eu,plurby,622
+51105330,"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",https://github.com/simeronAI/marlin,github.com,CostasSarantino,472
+51104263,1700 rave tapes uploaded to the Internet Archive,https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html,boingboing.net,cainxinth,398
+51110905,Why is everyone making the same game?,https://hkattelu.com/blog/why-is-everyone-making-the-same-game/,hkattelu.com,chungusman,376
+51109767,Ask HN: Best short but information dense books?,https://news.ycombinator.com/item?id=51109767,news.ycombinator.com,ex-aws-dude,369
+51102377,Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis,https://github.com/constantterm/gln,github.com,eab-,303
+51106023,"Small, quirky, needy: building language models from scratch [video]",https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch,media.ccc.de,freelaptops,247
+51106581,Japan engineer behind QR code drew inspiration from Go board games with father,https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c,mainichi.jp,giuliomagnifico,210
+51111927,Happy 17th Birthday to Krebsonsecurity.com,https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/,krebsonsecurity.com,notfried,177
+51109304,ConfusedTCP: Linux remote kernel memory corruption on default configuration,https://www.openwall.com/lists/oss-security/2026/12/29/9,openwall.com,agusnicco,176
+51108394,"We have forgotten that privacy is a means, not a goal [video]",https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal,media.ccc.de,layer8,168
+51105149,The next wave of software innovation will come from removing layers,https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers,serce.me,theanonymousone,152
+51099258,EWM – Emacs Wayland Manager,https://codeberg.org/ezemtsov/ewm,codeberg.org,long____cat,147
+51108351,"Troomi: “Military-grade security” for kids, zero-grade security in practice",https://pentester.ca/blog/troomi,pentester.ca,usdogu,130
+51112813,ChatGPT is not your friend,http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html,schwitzsplinters.blogspot.com,ykgoon,110
+51110347,String operations are evil,https://boppreh.com/strings,boppreh.com,BoppreH,103
+51098506,A £6 radar motion sensor that detects people through a closed door,https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/,shkspr.mobi,titusblair,102
+51104864,"Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",https://john-leitch.github.io/win31.html,john-leitch.github.io,JohnLeitch,99
+51099219,"Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",https://melb.now/,melb.now,imshuhao,96
+51109261,5.4M Solar Panels,https://tech.marksblogg.com/american-solar-farms-v3.html,tech.marksblogg.com,marklit,91
+51102137,Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX,https://github.com/colombo-77/trapman,github.com,champike,82
+51106701,TexFont: A font that typesets LaTeX,https://theblazehen.github.io/texfont/,theblazehen.github.io,behnamoh,69
+51109285,How Postgres Gets Developed,https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/,snowflake.com,craigkerstiens,50
+51103200,Building a Statically Typed Shell,https://crowdhailer.me/2026-12-29/statically-typed-shell/,crowdhailer.me,crowdhailer,38
+51100388,Building a joyful and extensive font-testing machine,https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/,lucassifoni.info,chantepierre,37
+51098743,Scientists turned fish cells into lasers,https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/,arstechnica.com,santiagovela,30
+51113632,AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months,https://soullessmusic.com/articles/biggest-ai-artists-december-2026,soullessmusic.com,graylien,27
+51113247,Show HN: VG – A heterogeneous parallel language for CPUs and GPUs,https://github.com/Kaiyao-Ge/vg-api,github.com,virtualkyrie,7
