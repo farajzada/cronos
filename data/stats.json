@@ -5,11 +5,11 @@
         "author": {
           "top": [
             {
-              "count": 73,
+              "count": 74,
               "value": "surprisetalk"
             },
             {
-              "count": 63,
+              "count": 65,
               "value": "speckx"
             },
             {
@@ -21,7 +21,7 @@
               "value": "gmays"
             },
             {
-              "count": 46,
+              "count": 47,
               "value": "zdw"
             },
             {
@@ -37,7 +37,7 @@
               "value": "theanonymousone"
             },
             {
-              "count": 30,
+              "count": 31,
               "value": "bookofjoe"
             },
             {
@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2892
+          "unique": 2907
         },
         "domain": {
           "top": [
             {
-              "count": 386,
+              "count": 387,
               "value": "github.com"
             },
             {
-              "count": 92,
+              "count": 93,
               "value": "news.ycombinator.com"
             },
             {
@@ -62,7 +62,7 @@
               "value": "arxiv.org"
             },
             {
-              "count": 51,
+              "count": 52,
               "value": "twitter.com"
             },
             {
@@ -79,21 +79,21 @@
             },
             {
               "count": 29,
+              "value": "nytimes.com"
+            },
+            {
+              "count": 29,
               "value": "anthropic.com"
             },
             {
               "count": 28,
               "value": "arstechnica.com"
-            },
-            {
-              "count": 27,
-              "value": "nytimes.com"
             }
           ],
-          "unique": 2952
+          "unique": 2965
         }
       },
-      "total_records": 4820
+      "total_records": 4850
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4920
+  "total_records": 4950
 }
