@@ -45,16 +45,16 @@
               "value": "andsoitis"
             }
           ],
-          "unique": 2907
+          "unique": 2922
         },
         "domain": {
           "top": [
             {
-              "count": 387,
+              "count": 389,
               "value": "github.com"
             },
             {
-              "count": 93,
+              "count": 96,
               "value": "news.ycombinator.com"
             },
             {
@@ -90,10 +90,10 @@
               "value": "arstechnica.com"
             }
           ],
-          "unique": 2965
+          "unique": 2983
         }
       },
-      "total_records": 4850
+      "total_records": 4880
     },
     "quotes": {
       "fields": {
@@ -191,5 +191,5 @@
       "total_records": 100
     }
   },
-  "total_records": 4950
+  "total_records": 4980
 }
